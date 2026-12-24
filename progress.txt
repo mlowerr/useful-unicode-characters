@@ -12,6 +12,21 @@ Alternate half fills      left / right
 Shading                   light / medium / dark / solid
 ░ ▒ ▓ █
 
+Weekly trends (low to high, one block per week)
+▁ ▂ ▃ ▄ ▅ ▆ ▇ █
+▇▆▆▄▂▁  Open blockers over six weeks (7, 6, 6, 4, 2, 1)
+
+Partial bars (one to eight hours in an eight-hour day)
+▏ ▎ ▍ ▌ ▋ ▊ ▉ █
+Use a monospaced font to align estimates across rows.
+█▍   11 hours
+█▋   13 hours
+
+Workload in days (one full block per day)
+██▎  2.25 days
+██▌  2.50 days
+██▊  2.75 days
+
 Four-square bars (each filled square represents 25 percentage points)
 0%	□□□□
 25%	■□□□
@@ -60,3 +75,16 @@ Symbol	Code point	Name
 █	U+2588	FULL BLOCK
 ▌	U+258C	LEFT HALF BLOCK
 ▪	U+25AA	BLACK SMALL SQUARE
+▁	U+2581	LOWER ONE EIGHTH BLOCK
+▂	U+2582	LOWER ONE QUARTER BLOCK
+▃	U+2583	LOWER THREE EIGHTHS BLOCK
+▄	U+2584	LOWER HALF BLOCK
+▅	U+2585	LOWER FIVE EIGHTHS BLOCK
+▆	U+2586	LOWER THREE QUARTERS BLOCK
+▇	U+2587	LOWER SEVEN EIGHTHS BLOCK
+▎	U+258E	LEFT ONE QUARTER BLOCK
+▊	U+258A	LEFT THREE QUARTERS BLOCK
+▏	U+258F	LEFT ONE EIGHTH BLOCK
+▍	U+258D	LEFT THREE EIGHTHS BLOCK
+▋	U+258B	LEFT FIVE EIGHTHS BLOCK
+▉	U+2589	LEFT SEVEN EIGHTHS BLOCK
