@@ -1,7 +1,10 @@
 Weekly status reports
 
 Decisions and alerts
-✓ Approved     ✗ Rejected     ⚠ Risk     ⚡ Urgent blocker
+✓ Approved     
+✗ Rejected     
+⚠ Risk     
+⚡Urgent blocker
 
 Project health (red / amber / green)
 ■ Red     Blocked
