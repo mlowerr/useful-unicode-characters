@@ -2,6 +2,26 @@
 
 A decent reference for all characters is available at [https://symbl.cc/en/unicode-table/#miscellaneous-symbols](https://symbl.cc/en/unicode/blocks/arrows/).  This is intended to provide easy access to characters of interest to me.
 
+## Copy symbols into PowerPoint or Excel
+
+Open a file and copy a symbol from the first few rows. Each project reference ends with a tab-separated table of symbols, Unicode code points and names that you can paste into Excel.
+
+| Reference | Sample | Use |
+| --- | --- | --- |
+| [Progress](progress.txt) | ○ ◔ ◑ ◕ ● | Show percent complete with circles, square bars or Excel formulas |
+| [Milestones](milestones.txt) | ▴ ◇ ◆ ★ ⚑ | Mark decisions, releases and deadlines on a roadmap |
+| [Arrows](arrows.txt) | → ⇄ ↗ ↘ ↻ | Connect tasks and show trends |
+| [Boxes](boxes.txt) | ☐ ☑ ☒ ▢ | Build checklists and frame phase labels |
+| [Lines](lines.txt) | ─ ┄ ├ └ | Separate sections and draw work breakdowns |
+| [Small shapes](shapes.txt) | • ◦ ▪ ◎ ⬡ | Distinguish workstreams and status levels |
+| [Footnotes](footnotes.txt) | * † ‡ § ‖ ¶ | Link slide figures and table entries to notes |
+
+For consistent sizing, try Segoe UI Symbol on Windows. Use a monospaced font such as Consolas for text diagrams. Check the result on the presentation device, since fonts can change how symbols appear. Pair each status with a label or percentage so readers can interpret it without color.
+
+## Other references
+
+[Dice](dice.txt) — ⚀ ⚁ ⚂ ⚃ ⚄ ⚅
+
 ## To enter direct from keyboard on
 
 ### Windows
