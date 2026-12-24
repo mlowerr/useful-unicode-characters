@@ -1,0 +1,49 @@
+Percent complete
+
+Circles (Harvey balls)     0% / 25% / 50% / 75% / 100%
+○ ◔ ◑ ◕ ●
+
+Single squares            0% / 50% / 100%
+□ ◧ ■
+
+Alternate half fills      left / right
+◐ ◑ ◧ ◨
+
+Shading                   light / medium / dark / solid
+░ ▒ ▓ █
+
+Four-square bars (each filled square represents 25 percentage points)
+0%	□□□□
+25%	■□□□
+50%	■■□□
+75%	■■■□
+100%	■■■■
+
+Weekly update
+◔  30%   Requirements
+◕  85%   Data migration
+● 100%   Pilot
+
+Excel formulas for a numeric percentage in A2 (0% to 100%)
+Paste into another cell and fill down. Both round down to the last
+completed quarter, so 99% still shows three quarters. Blanks stay blank.
+
+=IF(A2="","",CHOOSE(1+INT(A2*4),"○","◔","◑","◕","●"))
+=IF(A2="","",REPT("■",INT(A2*4))&REPT("□",4-INT(A2*4)))
+
+Unicode reference
+Symbol	Code point	Name
+○	U+25CB	WHITE CIRCLE
+◔	U+25D4	CIRCLE WITH UPPER RIGHT QUADRANT BLACK
+◑	U+25D1	CIRCLE WITH RIGHT HALF BLACK
+◕	U+25D5	CIRCLE WITH ALL BUT UPPER LEFT QUADRANT BLACK
+●	U+25CF	BLACK CIRCLE
+□	U+25A1	WHITE SQUARE
+◧	U+25E7	SQUARE WITH LEFT HALF BLACK
+■	U+25A0	BLACK SQUARE
+◐	U+25D0	CIRCLE WITH LEFT HALF BLACK
+◨	U+25E8	SQUARE WITH RIGHT HALF BLACK
+░	U+2591	LIGHT SHADE
+▒	U+2592	MEDIUM SHADE
+▓	U+2593	DARK SHADE
+█	U+2588	FULL BLOCK
