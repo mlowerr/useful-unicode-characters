@@ -19,6 +19,17 @@ Four-square bars (each filled square represents 25 percentage points)
 75%	■■■□
 100%	■■■■
 
+Ten-segment bar (one block per 10% complete)
+██████░░░░  60%
+
+Excel formula for a percentage in A2 from 0% to 100%
+=IF(A2="","",REPT("█",INT(A2*10))&REPT("░",10-INT(A2*10)))
+
+Timeline (full day / half day / checkpoint)
+█ ▌ ▪
+██▌  Testing, 2.5 days
+   ▪ Review on day 4
+
 Weekly update
 ◔  30%   Requirements
 ◕  85%   Data migration
@@ -47,3 +58,5 @@ Symbol	Code point	Name
 ▒	U+2592	MEDIUM SHADE
 ▓	U+2593	DARK SHADE
 █	U+2588	FULL BLOCK
+▌	U+258C	LEFT HALF BLOCK
+▪	U+25AA	BLACK SMALL SQUARE

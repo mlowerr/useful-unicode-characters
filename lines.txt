@@ -21,6 +21,11 @@ Diagonal
 Line ends
 ╴ ╵ ╶ ╷ ╸ ╹ ╺ ╻
 
+Work breakdown (branch / last item / continuation)
+├──
+└──
+│
+
 Dividers
 ────────────────────
 ━━━━━━━━━━━━━━━━━━━━

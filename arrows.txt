@@ -3,6 +3,10 @@ Arrows for dependencies and trends
 Handoffs
 → ← ↔ ↑ ↓ ↕
 
+Schedule (kickoff / deadline)
+↦ ⇥
+↦ 3 Jun  Design review  ⇥ 7 Jun
+
 Trends
 ↗ ↘ ↖ ↙
 
@@ -63,3 +67,5 @@ Symbol	Code point	Name
 ⟶	U+27F6	LONG RIGHTWARDS ARROW
 ⟵	U+27F5	LONG LEFTWARDS ARROW
 ⟷	U+27F7	LONG LEFT RIGHT ARROW
+↦	U+21A6	RIGHTWARDS ARROW FROM BAR
+⇥	U+21E5	RIGHTWARDS ARROW TO BAR
