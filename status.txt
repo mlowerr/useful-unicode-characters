@@ -1,0 +1,45 @@
+Weekly status reports
+
+Decisions and alerts
+✓ Approved     ✗ Rejected     ⚠ Risk     ⚡ Urgent blocker
+
+Project health (red / amber / green)
+■ Red     Blocked
+▲ Amber   At risk
+● Green   On track
+
+Weekly update
+✓ Budget approved for the pilot.
+⚠ Vendor delivery may slip by two days.
+⚡ Testing is blocked. IT to restore access by noon.
+
+Metrics and estimates
+Δ  Change       Schedule Δ +2 days vs. baseline
+≈  Estimate     Remaining effort ≈ 40 hours
+±  Range        Forecast cost $50k ± $5k
+∑  Total        ∑ Planned hours across teams
+∞  Ongoing      Support continues after launch
+
+Contract references
+§  Section      Statement of work § 4.2
+¶  Paragraph    Acceptance criteria, ¶ 3
+
+Some apps display ⚠ and ⚡ as emoji. Keep the label when alignment
+or color matters.
+
+Unicode reference
+Symbol	Code point	Name
+✓	U+2713	CHECK MARK
+✗	U+2717	BALLOT X
+⚠	U+26A0	WARNING SIGN
+⚡	U+26A1	HIGH VOLTAGE SIGN
+■	U+25A0	BLACK SQUARE
+▲	U+25B2	BLACK UP-POINTING TRIANGLE
+●	U+25CF	BLACK CIRCLE
+Δ	U+0394	GREEK CAPITAL LETTER DELTA
+≈	U+2248	ALMOST EQUAL TO
+±	U+00B1	PLUS-MINUS SIGN
+∑	U+2211	N-ARY SUMMATION
+∞	U+221E	INFINITY
+§	U+00A7	SECTION SIGN
+¶	U+00B6	PILCROW SIGN

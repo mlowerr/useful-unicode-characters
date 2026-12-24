@@ -8,6 +8,7 @@ Open a file and copy a symbol from the first few rows. Each project reference en
 
 | Reference | Sample | Use |
 | --- | --- | --- |
+| [Status reports](status.txt) | ✓ ✗ ⚠ ⚡ Δ ≈ | Flag risks, record decisions and summarize estimates |
 | [Progress](progress.txt) | ○ ◔ ◑ ◕ ● | Show percent complete with circles, square bars or Excel formulas |
 | [Milestones](milestones.txt) | ▴ ◇ ◆ ★ ⚑ | Mark decisions, releases and deadlines on a roadmap |
 | [Arrows](arrows.txt) | → ⇄ ↗ ↘ ↻ | Connect tasks and show trends |
